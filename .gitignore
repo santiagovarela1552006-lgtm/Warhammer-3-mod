@@ -1,0 +1,8 @@
+# Rust build output for packtool
+tools/packtool/target/
+# Backups written by `packtool migrate` (git history already keeps the old files)
+.migrate-backup/
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini

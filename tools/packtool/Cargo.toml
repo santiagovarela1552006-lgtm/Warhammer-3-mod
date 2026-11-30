@@ -1,0 +1,19 @@
+[package]
+name = "packtool"
+version = "0.1.0"
+edition = "2021"
+description = "Builds a Total War mod .pack from TSV tables, and checks/diffs them against vanilla extracts."
+publish = false
+
+[dependencies]
+# Pinned to the RPFM release this project was set up with. Same TSV format as RPFM 5.x's GUI.
+rpfm_lib = "=5.3.3"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+anyhow = "1"
+csv = "1"
+walkdir = "2"
+
+[profile.release]
+opt-level = 3

@@ -1,0 +1,4 @@
+commit 42290ba010661ce3ac426a307fd8d6b3ea0f2c5b
+date   2026-11-03 17:15:45 +0100
+msg    Updated wh3 schemas for patch 9.0.5
+repo   https://github.com/Frodo45127/rpfm-schemas (head 42290ba)

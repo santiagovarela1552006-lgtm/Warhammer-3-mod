@@ -1,0 +1,15 @@
+# Settings for packtool. Paths are relative to this file.
+
+# RPFM game key. One of: warhammer_3, warhammer_2, warhammer, three_kingdoms, troy,
+# pharaoh, pharaoh_dynasties, thrones_of_britannia, attila, rome_2, shogun_2, napoleon, empire, arena
+game = "warhammer_3"
+
+# Game version on the gaming laptop. It is also the folder name of the vanilla extract
+# (vanilla/<game_version>/). Change it when the game patches and you re-extract.
+game_version = "9.0.5"
+
+# Name of the .pack written to build/. Lowercase, no spaces is safest.
+pack_name = "cb_lord_builds.pack"
+
+# Schema used to read and write tables. tools/update_schema.sh refreshes it.
+schema = "schema/schema_wh3.ron"
