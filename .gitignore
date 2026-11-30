@@ -6,3 +6,5 @@ tools/packtool/target/
 .DS_Store
 Thumbs.db
 desktop.ini
+# Local link created by tools/setup.sh
+/packtool
